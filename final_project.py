@@ -131,7 +131,7 @@ def main():
             total = get_total(expenses)
             avg = get_average(expenses)
             print("\n--- Expense Summary ---")
-            print("Total spent: $", round(total, 2))
+            print("Number of expenses:", len(expenses))
             
 
         elif choice == "4":
