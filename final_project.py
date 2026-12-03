@@ -121,7 +121,7 @@ def main():
             if len(expenses) == 0:
                 print("No expenses saved yet.")
             else:
-                print("\nYour Expenses:")
+                print("\n--- Your Expenses ---")
                 num = 1
                 for exp in expenses:
                     print(num, "-", exp["item"], "[" + exp["category"] + "]: $", round(exp["amount"], 2))
