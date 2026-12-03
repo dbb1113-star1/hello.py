@@ -138,7 +138,7 @@ def main():
             cats = get_categories(expenses)
             if len(cats) == 0:
                 print("No categories yet.")
-            else:
+            print("\nCategories used (" + str(len(cats)) + "):")
                 print("\nCategories used:")
                 for c in cats:
                     print("*", c)
