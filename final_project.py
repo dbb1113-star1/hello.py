@@ -130,8 +130,9 @@ def main():
         elif choice == "3":
             total = get_total(expenses)
             avg = get_average(expenses)
-            print("\nTotal spent: $", round(total, 2))
-            print("Average expense: $", round(avg, 2))
+            print("\n--- Expense Summary ---")
+            print("Total spent: $", round(total, 2))
+            
 
         elif choice == "4":
             cats = get_categories(expenses)
