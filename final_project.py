@@ -131,15 +131,16 @@ def main():
             total = get_total(expenses)
             avg = get_average(expenses)
             print("\n--- Expense Summary ---")
+            print("Total spent: $", round(total, 2))
+            print("Average expense: $", round(avg, 2))
             print("Number of expenses:", len(expenses))
-            
 
         elif choice == "4":
             cats = get_categories(expenses)
             if len(cats) == 0:
                 print("No categories yet.")
-            print("\nCategories used (" + str(len(cats)) + "):")
-                print("\nCategories used:")
+            else:
+                print("\nCategories used (" + str(len(cats)) + "):")
                 for c in cats:
                     print("*", c)
 
